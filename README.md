@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=sudo3rs%20(Masriyan)&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
 
-# 🛡️ Cybersecurity Practitioner & Open-Source Contributor
+# Welcome to my Github Profile 
 
 *Threat Hunting · Digital Forensics & Incident Response · Detection Engineering · OSINT · Security Automation*
 
