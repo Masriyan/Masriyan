@@ -9,7 +9,6 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=Masriyan&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/Masriyan?label=Followers&style=flat-square&color=blue" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Masriyan?label=Stars&style=flat-square&color=yellow" alt="Stars" />
   <img src="https://img.shields.io/badge/Indonesia-🇮🇩-red?style=flat-square" alt="Indonesia" />
 </p>
 
@@ -27,11 +26,11 @@
 
 ## 👋 About Me
 
-My professional focus lies at the intersection of **incident response, threat intelligence, detection engineering, and the development of practical security tools**. 
+My professional focus lies at the intersection of **incident response, threat intelligence, detection engineering, and the development of practical security tools**.
 
 I believe in understanding systems deeply, especially when documentation is sparse or answers are hidden within complex logs. Many of the repositories here originated from a specific investigation need, a repetitive task I wanted to automate, or a hypothesis I needed to test in a controlled environment.
 
-This profile serves as a **transparent record of my learning and development**. Not every repository contains a polished, production-ready tool; many are experimental prototypes, research notes, or early-stage concepts. I keep them public because sharing the process—including the iterations, limitations, and lessons learned—can often be as valuable to the community as a finished product.
+This profile serves as a **transparent record of my learning and development**. Not every repository contains a polished, production-ready tool; many are experimental prototypes, research notes, or early-stage concepts. I keep them public because sharing the process, including the iterations, limitations, and lessons learned, can often be as valuable to the community as a finished product.
 
 I value **practical solutions, readable code, reproducible research, and constructive feedback** from peers who approach problems from different perspectives.
 
@@ -93,20 +92,55 @@ I value **practical solutions, readable code, reproducible research, and constru
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Masriyan&show_icons=true&theme=radical&hide_border=true&title_color=ff6e96&icon_color=79dafa&text_color=e8e8e8&bg_color=0d1117" alt="GitHub Stats" height="180em"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Masriyan&theme=radical&hide_border=true&stroke=0000&ring=ff6e96&fire=79dafa&currStreakLabel=79dafa" alt="GitHub Streak" height="180em"/>
+
+  <img src="https://github-readme-stats.vercel.app/api?username=Masriyan&show_icons=true&theme=radical&hide_border=true&title_color=ff6e96&icon_color=79dafa&text_color=e8e8e8&bg_color=0d1117&count_private=true&include_all_commits=true" alt="GitHub Stats" height="180em"/>
+
+  <img src="https://streak-stats.demolab.com?user=Masriyan&theme=radical&hide_border=true&ring=ff6e96&fire=79dafa&currStreakLabel=79dafa" alt="GitHub Streak" height="180em"/>
+
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masriyan&layout=compact&theme=radical&hide_border=true&title_color=ff6e96&text_color=e8e8e8&bg_color=0d1117" alt="Top Languages" height="180em"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time.svg?username=Masriyan&theme=radical&utcOffset=7" alt="Productive Time" height="180em"/>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masriyan&layout=compact&theme=radical&hide_border=true&title_color=ff6e96&text_color=e8e8e8&bg_color=0d1117&langs_count=8" alt="Top Languages" height="180em"/>
+
+  <img src="https://github-profile-trophy.vercel.app/?username=Masriyan&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub Trophies" height="180em"/>
+
 </div>
+
+<div align="center">
+
+  <img src="https://ghchart.rshah.org/ff6e96/Masriyan" alt="Contribution Graph" width="100%"/>
+
+</div>
+
+<details>
+<summary>📈 Lihat lebih banyak statistik</summary>
+
+<div align="center">
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Masriyan&theme=radical" alt="Profile Details" width="100%"/>
+
+</div>
+
+<div align="center">
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masriyan&theme=radical" alt="Repos per Language" height="180em"/>
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masriyan&theme=radical" alt="Most Commit Language" height="180em"/>
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Masriyan&theme=radical" alt="Stats Card" height="180em"/>
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Masriyan&theme=radical&utcOffset=7" alt="Productive Time" height="180em"/>
+
+</div>
+
+</details>
 
 ---
 
 ## 🌟 Featured Projects
 
-These repositories are good starting points if you are exploring my work. 
+These repositories are good starting points if you are exploring my work.
 
 <table>
   <tr>
@@ -118,7 +152,7 @@ These repositories are good starting points if you are exploring my work.
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill">Claude-Code-CyberSecurity-Skill</a></h3>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/Claude-Code-CyberSecurity-Skill?style=flat-square" /></p>
-      <p>A comprehensive suite of 39 structured Claude Code skills tailored for defensive, authorized offensive, CTI, malware analysis, and AI security workflows.</p>
+      <p>A comprehensive suite of structured Claude Code skills tailored for defensive, authorized offensive, CTI, malware analysis, and AI security workflows.</p>
     </td>
   </tr>
   <tr>
@@ -165,7 +199,7 @@ I group my public work by its primary purpose rather than by popularity. Some re
 | Repository | Scope |
 | --- | --- |
 | [**Asu-SOAR**](https://github.com/Masriyan/Asu-SOAR) | An enterprise-grade experimental SOAR platform unifying security tools into a single operational interface. |
-| [**Claude-Code-CyberSecurity-Skill**](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill) | 39 Claude Code skills for security workflows, spanning incident response, hunting, AI security, and purple teaming. |
+| [**Claude-Code-CyberSecurity-Skill**](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill) | Claude Code skills for security workflows, spanning incident response, hunting, AI security, and purple teaming. |
 | [**claude-code-expert-bounty**](https://github.com/Masriyan/claude-code-expert-bounty) | A specialized Claude Code skill for bug bounty researchers, tying impact claims to specific artifacts and policy excerpts. |
 | [**gemini-security-skills**](https://github.com/Masriyan/gemini-security-skills) | Structured security and engineering skills for Gemini CLI, focusing on research, threat intelligence, and agent security. |
 | [**Octopus-Ai**](https://github.com/Masriyan/Octopus-Ai) | An AI assistant experiment exploring ways to support everyday technical workflows with multi-agent automation. |
@@ -299,7 +333,7 @@ When I have findings worth documenting, I usually publish them in a repository o
 
 For project-specific problems, please use that repository's **Issues** or **Discussions** tab. For direct professional inquiries or collaborations, you can reach me at [riyan.pratama@security-life.org](mailto:riyan.pratama@security-life.org).
 
-If any of these tools have saved you time or aided your research, I am genuinely glad to hear it. If you would like to support my work, you can [buy me a coffee](https://paypal.me/riyansuryapratama)—though there is absolutely no obligation.
+If any of these tools have saved you time or aided your research, I am genuinely glad to hear it. If you would like to support my work, you can [buy me a coffee](https://paypal.me/riyansuryapratama), though there is absolutely no obligation.
 
 ---
 
