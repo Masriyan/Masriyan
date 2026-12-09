@@ -93,17 +93,27 @@ I value **practical solutions, readable code, reproducible research, and constru
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=Masriyan&show_icons=true&theme=radical&hide_border=true&title_color=ff6e96&icon_color=79dafa&text_color=e8e8e8&bg_color=0d1117&count_private=true&include_all_commits=true" alt="GitHub Stats" height="180em"/>
-
-  <img src="https://streak-stats.demolab.com?user=Masriyan&theme=radical&hide_border=true&ring=ff6e96&fire=79dafa&currStreakLabel=79dafa" alt="GitHub Streak" height="180em"/>
+  <img src="https://streak-stats.demolab.com?user=Masriyan&theme=radical&hide_border=true&ring=ff6e96&fire=79dafa&currStreakLabel=79dafa" alt="GitHub Streak" width="60%"/>
 
 </div>
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masriyan&layout=compact&theme=radical&hide_border=true&title_color=ff6e96&text_color=e8e8e8&bg_color=0d1117&langs_count=8" alt="Top Languages" height="180em"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Masriyan&theme=radical" alt="Profile Details" width="90%"/>
 
-  <img src="https://github-profile-trophy.vercel.app/?username=Masriyan&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub Trophies" height="180em"/>
+</div>
+
+<div align="center">
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masriyan&theme=radical" alt="Top Languages by Repo" height="180em"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masriyan&theme=radical" alt="Top Languages by Commit" height="180em"/>
+
+</div>
+
+<div align="center">
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Masriyan&theme=radical" alt="Stats" height="180em"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Masriyan&theme=radical&utcOffset=7" alt="Productive Time (UTC+7)" height="180em"/>
 
 </div>
 
@@ -112,29 +122,6 @@ I value **practical solutions, readable code, reproducible research, and constru
   <img src="https://ghchart.rshah.org/ff6e96/Masriyan" alt="Contribution Graph" width="100%"/>
 
 </div>
-
-<details>
-<summary>📈 Lihat lebih banyak statistik</summary>
-
-<div align="center">
-
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Masriyan&theme=radical" alt="Profile Details" width="100%"/>
-
-</div>
-
-<div align="center">
-
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masriyan&theme=radical" alt="Repos per Language" height="180em"/>
-
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masriyan&theme=radical" alt="Most Commit Language" height="180em"/>
-
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Masriyan&theme=radical" alt="Stats Card" height="180em"/>
-
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Masriyan&theme=radical&utcOffset=7" alt="Productive Time" height="180em"/>
-
-</div>
-
-</details>
 
 ---
 
