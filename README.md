@@ -1,166 +1,319 @@
 <div align="center">
 
-# Hey, I'm Riyan.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=sudo3rs%20(Masriyan)&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
 
-**Cybersecurity practitioner and open-source tinkerer from Indonesia.**
+# 🛡️ Cybersecurity Practitioner & Open-Source Contributor
 
-Threat hunting · Digital forensics · Detection engineering · OSINT · Security automation
+*Threat Hunting · Digital Forensics & Incident Response · Detection Engineering · OSINT · Security Automation*
 
-<a href="https://github.com/Masriyan">GitHub</a> · <a href="https://www.security-life.org">Website</a> · <a href="https://sudo3rs.medium.com/">Writing</a> · <a href="https://www.linkedin.com/in/sudo3rs/">LinkedIn</a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Masriyan&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Masriyan?label=Followers&style=flat-square&color=blue" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Masriyan?label=Stars&style=flat-square&color=yellow" alt="Stars" />
+  <img src="https://img.shields.io/badge/Indonesia-🇮🇩-red?style=flat-square" alt="Indonesia" />
+</p>
+
+<p>
+  <a href="https://github.com/Masriyan"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.security-life.org"><img src="https://img.shields.io/badge/Website-security--life.org-blue?style=flat-square&logo=firefox&logoColor=white" alt="Website" /></a>
+  <a href="https://sudo3rs.medium.com/"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.linkedin.com/in/sudo3rs/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/sudo3rs"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a>
+</p>
 
 </div>
 
 ---
 
-### A little about me
+## 👋 About Me
 
-Most of my work sits somewhere between incident response, threat intelligence, detection engineering, and building small security tools.
+My professional focus lies at the intersection of **incident response, threat intelligence, detection engineering, and the development of practical security tools**. 
 
-I like understanding how things work, especially when the documentation is incomplete or the answer is buried in logs. Many repositories here began as something I needed for an investigation, a routine task I wanted to simplify, or an idea worth testing in a lab.
+I believe in understanding systems deeply, especially when documentation is sparse or answers are hidden within complex logs. Many of the repositories here originated from a specific investigation need, a repetitive task I wanted to automate, or a hypothesis I needed to test in a controlled environment.
 
-Not everything here is a finished product. Some projects are maintained utilities, others are research notes, prototypes, or earlier experiments. I keep them public because sharing the process, including what still needs improvement, can be useful too.
+This profile serves as a **transparent record of my learning and development**. Not every repository contains a polished, production-ready tool; many are experimental prototypes, research notes, or early-stage concepts. I keep them public because sharing the process—including the iterations, limitations, and lessons learned—can often be as valuable to the community as a finished product.
 
-I am usually interested in practical problems, readable code, reproducible findings, and feedback from people who see things differently.
-
-### What I usually work on
-
-| Area | What interests me |
-| --- | --- |
-| **Threat hunting and CTI** | Turning scattered indicators, behaviors, and open-source evidence into useful leads. |
-| **DFIR and malware triage** | Collecting artifacts, understanding suspicious files, and documenting what the evidence actually supports. |
-| **Detection engineering** | Writing and improving SIEM use cases, analytics, and incident-response workflows. |
-| **Security tooling** | Building focused utilities that reduce repetitive work without hiding important context. |
-| **AI-assisted security** | Exploring where agents and automation help analysts, and where their behavior still needs oversight. |
-
-### A few projects to start with
-
-These are useful starting points if you are new to my repositories. The full public catalog is further down.
-
-| Project | Why you might open it |
-| --- | --- |
-| [**FlatScan**](https://github.com/Masriyan/FlatScan) | Static malware triage in Go. Inspect a file without executing it, collect indicators, review PE metadata, and export findings for further analysis. |
-| [**Claude Code CyberSecurity Skills**](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill) | 22 structured Claude Code skills spanning defensive and authorized offensive workflows, CTI, malware analysis, IR, AI security, and more. |
-| [**MacFIRE**](https://github.com/Masriyan/MacFIRE) | macOS-oriented forensic collection and investigation, with artifact review and reporting features. |
-| [**CrotDalam**](https://github.com/Masriyan/CrotDalam) | Public TikTok OSINT collection and analysis using a browser rather than a paid API. |
-| [**PHANTOM Web**](https://github.com/Masriyan/phantom-web) | A lightweight, browser-based workspace for IOC extraction, ATT&CK mapping, local triage and notes. |
-| [**ShortIT**](https://github.com/Masriyan/ShortIT) | Measure where Claude Code tokens are spent and compare optimizations against a real baseline. |
-| [**FuFuFaFa**](https://github.com/Masriyan/FuFuFaFa) | AWS security auditing experiments and configuration review. |
-| [**OpenBOM**](https://github.com/Masriyan/OpenBOM) | Software supply-chain risk research and dependency visibility. |
-
-<sub>Each repository has its own scope, setup instructions, limitations and license. Please read those before using the code.</sub>
+I value **practical solutions, readable code, reproducible research, and constructive feedback** from peers who approach problems from different perspectives.
 
 ---
 
-## Repository directory
+## 🎯 Core Focus Areas
 
-I group my public work by its main purpose rather than by stars or popularity. Some repositories overlap across disciplines, so each one appears once in the catalog below. Archived projects remain listed because they may still be useful as references.
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <img src="https://img.shields.io/badge/Threat%20Intelligence-🎯-blue?style=for-the-badge" /><br/>
+      <small>Synthesizing scattered indicators and OSINT data into actionable intelligence</small>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://img.shields.io/badge/DFIR-🔍-green?style=for-the-badge" /><br/>
+      <small>Systematic artifact collection and evidence-based reporting</small>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://img.shields.io/badge/Detection%20Engineering-⚙️-orange?style=for-the-badge" /><br/>
+      <small>Developing SIEM use cases and automated response workflows</small>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://img.shields.io/badge/Security%20Tooling-🛠️-purple?style=for-the-badge" /><br/>
+      <small>Creating focused utilities that streamline repetitive tasks</small>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://img.shields.io/badge/AI%20Security-🤖-red?style=for-the-badge" /><br/>
+      <small>Exploring practical AI applications with strict oversight</small>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Shell" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SIEM-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="SIEM" />
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-E51919?style=flat-square" alt="MITRE ATT&CK" />
+  <img src="https://img.shields.io/badge/OSINT-FF6F00?style=flat-square&logo=google&logoColor=white" alt="OSINT" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Masriyan&show_icons=true&theme=radical&hide_border=true&title_color=ff6e96&icon_color=79dafa&text_color=e8e8e8&bg_color=0d1117" alt="GitHub Stats" height="180em"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Masriyan&theme=radical&hide_border=true&stroke=0000&ring=ff6e96&fire=79dafa&currStreakLabel=79dafa" alt="GitHub Streak" height="180em"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masriyan&layout=compact&theme=radical&hide_border=true&title_color=ff6e96&text_color=e8e8e8&bg_color=0d1117" alt="Top Languages" height="180em"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time.svg?username=Masriyan&theme=radical&utcOffset=7" alt="Productive Time" height="180em"/>
+</div>
+
+---
+
+## 🌟 Featured Projects
+
+These repositories are good starting points if you are exploring my work. 
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 <a href="https://github.com/Masriyan/FlatScan">FlatScan</a></h3>
+      <p><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/FlatScan?style=flat-square" /></p>
+      <p>A static malware triage and analysis engine. Inspects files without execution, extracts IOCs, analyzes PE metadata, and exports structured findings.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill">Claude-Code-CyberSecurity-Skill</a></h3>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/Claude-Code-CyberSecurity-Skill?style=flat-square" /></p>
+      <p>A comprehensive suite of 39 structured Claude Code skills tailored for defensive, authorized offensive, CTI, malware analysis, and AI security workflows.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 <a href="https://github.com/Masriyan/OpenBOM">OpenBOM</a></h3>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/OpenBOM?style=flat-square" /></p>
+      <p>An open-source supply-chain threat-hunting platform that builds detailed Software Bill of Materials (SBOM) for Linux fleets to identify dependency risks.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍎 <a href="https://github.com/Masriyan/MacFIRE">MacFIRE</a></h3>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/MacFIRE?style=flat-square" /></p>
+      <p>A macOS-oriented forensic collection and incident-response utility for live triage, artifact review, and structured reporting.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 <a href="https://github.com/Masriyan/ExpertRecon">ExpertRecon</a></h3>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/ExpertRecon?style=flat-square" /></p>
+      <p>An integrated reconnaissance tool combining various OSINT and active scanning techniques to help security professionals map authorized attack surfaces.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/Masriyan/Asu-SOAR">Asu-SOAR</a></h3>
+      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/Asu-SOAR?style=flat-square" /></p>
+      <p>An experimental Security Orchestration, Automation, and Response (SOAR) platform designed to unify various security tools into a cohesive operational interface.</p>
+    </td>
+  </tr>
+</table>
+
+<sub>Each repository has its own scope, setup instructions, limitations, and license. Please review the respective README before deploying or modifying the code.</sub>
+
+---
+
+## 📂 Repository Directory
+
+I group my public work by its primary purpose rather than by popularity. Some repositories overlap across disciplines, so each appears once in the catalog below. Archived projects remain listed as they may still serve as useful references.
 
 <!-- REPOSITORIES:START -->
-<sub>39 public repositories in this index. Initial curated snapshot. Run the catalog workflow to include all currently public repositories.</sub>
 
-### AI, agent workflows and automation
+### 🤖 AI, Agent Workflows & Automation
+
+<details>
+<summary>Click to expand (8 repositories)</summary>
 
 | Repository | Scope |
 | --- | --- |
-| [**Asu-SOAR**](https://github.com/Masriyan/Asu-SOAR) | An experimental security orchestration and response platform with integrations and a unified operations interface. |
-| [**Claude-Code-CyberSecurity-Skill**](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill) | A collection of 22 Claude Code skills for security workflows, from incident response and hunting to AI security, CTI and purple teaming. |
-| [**gemini-security-skills**](https://github.com/Masriyan/gemini-security-skills) | Structured security and engineering skills for Gemini CLI, including research, threat-intelligence workflows and agent security. |
-| [**Octopus-Ai**](https://github.com/Masriyan/Octopus-Ai) | An AI assistant experiment exploring ways to support everyday workflows with automation. |
-| [**semar**](https://github.com/Masriyan/semar) | Research on evaluating security risks in AI agents, configurations, prompts and connected tools. |
+| [**Asu-SOAR**](https://github.com/Masriyan/Asu-SOAR) | An enterprise-grade experimental SOAR platform unifying security tools into a single operational interface. |
+| [**Claude-Code-CyberSecurity-Skill**](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill) | 39 Claude Code skills for security workflows, spanning incident response, hunting, AI security, and purple teaming. |
+| [**claude-code-expert-bounty**](https://github.com/Masriyan/claude-code-expert-bounty) | A specialized Claude Code skill for bug bounty researchers, tying impact claims to specific artifacts and policy excerpts. |
+| [**gemini-security-skills**](https://github.com/Masriyan/gemini-security-skills) | Structured security and engineering skills for Gemini CLI, focusing on research, threat intelligence, and agent security. |
+| [**Octopus-Ai**](https://github.com/Masriyan/Octopus-Ai) | An AI assistant experiment exploring ways to support everyday technical workflows with multi-agent automation. |
+| [**semar**](https://github.com/Masriyan/semar) | A Multi-Agent Evaluation System for Risk, configuration, and AI security (Sistem Evaluasi Multi-Agen untuk Risk & keAmanan aI). |
 | [**ShortIT**](https://github.com/Masriyan/ShortIT) | Audits Claude Code session token usage and helps compare practical cost reductions against a recorded baseline. |
-| [**X-n8-Exnate**](https://github.com/Masriyan/X-n8-Exnate) | Security automation and SOC workflow examples connecting orchestration approaches such as n8n and XSOAR. |
+| [**X-n8-Exnate**](https://github.com/Masriyan/X-n8-Exnate) | Agentic SOC playbook collection bridging n8n and Palo Alto XSOAR, utilizing AI agents for dynamic SIEM alert triage. |
 
-### Malware analysis, DFIR and detection
+</details>
+
+### 🔬 Malware Analysis, DFIR & Detection
+
+<details>
+<summary>Click to expand (11 repositories)</summary>
 
 | Repository | Scope |
 | --- | --- |
-| [**DevoSIEM_UCL**](https://github.com/Masriyan/DevoSIEM_UCL) | Detection use cases and response workflow material for Devo SIEM environments. |
-| [**FlatScan**](https://github.com/Masriyan/FlatScan) | A local, static file-analysis engine in Go with IOC extraction, PE intelligence, heuristics and analyst-oriented exports. |
-| [**MacFIRE**](https://github.com/Masriyan/MacFIRE) | macOS forensic collection and incident-response utilities for live triage, artifact review and reporting. |
-| [**OpenBOM**](https://github.com/Masriyan/OpenBOM) | Software supply-chain visibility and package-risk research, with vulnerability and lifecycle context. |
-| [**Qradar-SIEM-Auditor**](https://github.com/Masriyan/Qradar-SIEM-Auditor) | Utilities for reviewing and auditing IBM QRadar SIEM deployments. |
-| [**Ransomeye**](https://github.com/Masriyan/Ransomeye) | A ransomware-focused detection and investigation project. |
-| [**StealerKiller**](https://github.com/Masriyan/StealerKiller) | Endpoint-oriented tooling for detecting and responding to signs of infostealer activity. |
+| [**DevoSIEM_UCL**](https://github.com/Masriyan/DevoSIEM_UCL) | Detection use cases and response workflow material tailored for Devo SIEM environments. |
+| [**FlatScan**](https://github.com/Masriyan/FlatScan) | A local, static file-analysis engine in Go with IOC extraction, PE intelligence, heuristics, and analyst-oriented exports. |
+| [**Kernel-syscall-Fuzzer**](https://github.com/Masriyan/Kernel-syscall-Fuzzer) | Experimental fuzzer targeting system calls for vulnerability research and kernel-level behavior analysis. |
+| [**MacFIRE**](https://github.com/Masriyan/MacFIRE) | macOS forensic collection and incident-response utilities for live triage, artifact review, and reporting. |
+| [**OpenBOM**](https://github.com/Masriyan/OpenBOM) | Software supply-chain visibility and package-risk research, generating comprehensive SBOMs for Linux environments. |
+| [**Qradar-SIEM-Auditor**](https://github.com/Masriyan/Qradar-SIEM-Auditor) | Utilities for reviewing, auditing, and assessing IBM QRadar SIEM deployments. |
+| [**Ransomeye**](https://github.com/Masriyan/Ransomeye) | A ransomware-focused detection and investigation research project. |
+| [**samnayiransomware**](https://github.com/Masriyan/samnayiransomware) | A ransomware-behavior simulation project intended strictly for controlled research and educational environments. |
+| [**StealerKiller**](https://github.com/Masriyan/StealerKiller) | Endpoint-oriented tooling for detecting, analyzing, and responding to infostealer malware activity. |
 | [**uclsoc_code**](https://github.com/Masriyan/uclsoc_code) | A CSOC use-case and detection-rule library with MITRE ATT&CK-aligned content. |
-| [**WinFire**](https://github.com/Masriyan/WinFire) | Windows incident-response tooling for forensic artifact collection and investigation support. |
+| [**WinFire**](https://github.com/Masriyan/WinFire) | Windows incident-response engine for forensic artifact collection and investigation support. |
 
-### Threat intelligence and OSINT
+</details>
+
+### 🌐 Threat Intelligence & OSINT
+
+<details>
+<summary>Click to expand (6 repositories)</summary>
 
 | Repository | Scope |
 | --- | --- |
-| [**CrotDalam**](https://github.com/Masriyan/CrotDalam) | Public TikTok OSINT collection using a browser, with video metadata and risk-oriented heuristics. |
-| [**CTI-Product-Assesment-Matrix**](https://github.com/Masriyan/CTI-Product-Assesment-Matrix) | A reference matrix for comparing cyber threat-intelligence products and their capabilities. |
-| [**IOC_Radar_X**](https://github.com/Masriyan/IOC_Radar_X) | Research on extracting and reviewing indicators of compromise from posts on X. |
-| [**Kalitellingence**](https://github.com/Masriyan/Kalitellingence) | Shell-based setup and additions for using Kali Linux as a threat-intelligence workstation. |
-| [**Obscura-Threat-Investigation**](https://github.com/Masriyan/Obscura-Threat-Investigation) | Threat-investigation notes, case material and security research writeups. |
-| [**phantom-web**](https://github.com/Masriyan/phantom-web) | A browser-based CTI workspace for IOC extraction, local file triage, ATT&CK mapping and reports. |
-| [**URL_Request_bot**](https://github.com/Masriyan/URL_Request_bot) | A Telegram-based helper for URL requests and supporting log workflows. |
+| [**CTI-Product-Assesment-Matrix**](https://github.com/Masriyan/CTI-Product-Assesment-Matrix) | A reference matrix for comparing enterprise-level cyber threat-intelligence products and their capabilities. |
+| [**CTI_Usecase_Library**](https://github.com/Masriyan/CTI_Usecase_Library) | A centralized library of structured threat intelligence use cases and analytical frameworks. |
+| [**Kalitellingence**](https://github.com/Masriyan/Kalitellingence) | Shell-based configurations and additions for transforming Kali Linux into a dedicated threat-intelligence workstation. |
+| [**Obscura-Threat-Investigation**](https://github.com/Masriyan/Obscura-Threat-Investigation) | Threat-investigation notes, case materials, and security research writeups. |
+| [**phantom-web**](https://github.com/Masriyan/phantom-web) | A browser-based CTI workspace for IOC extraction, local file triage, ATT&CK mapping, and reporting. |
+| [**URL_Request_bot**](https://github.com/Masriyan/URL_Request_bot) | A Telegram-based helper for automating URL requests and supporting log analysis workflows. |
 
-### Reconnaissance and authorized testing
+</details>
+
+### 🎯 Reconnaissance & Authorized Testing
+
+<details>
+<summary>Click to expand (6 repositories)</summary>
 
 | Repository | Scope |
 | --- | --- |
 | [**Aegis**](https://github.com/Masriyan/Aegis) <sub>(archived)</sub> | A single-file URL reconnaissance and OSINT enrichment application with optional active checks. |
-| [**Bucin**](https://github.com/Masriyan/Bucin) | External reconnaissance and asset discovery experiments. |
-| [**CVE-2026-85097**](https://github.com/Masriyan/CVE-2026-85097) | A repository labeled as a Bricksforge vulnerability PoC, including a checker and defensive rule examples; verify advisory status independently. |
-| [**ExpertXSS**](https://github.com/Masriyan/ExpertXSS) | An XSS and reflection testing utility with context-aware checks for permitted targets. |
-| [**Makassarscan**](https://github.com/Masriyan/Makassarscan) | A reconnaissance toolkit for collecting and reviewing information about authorized targets. |
-| [**Waduh**](https://github.com/Masriyan/Waduh) | A WordPress assessment toolkit combining enumeration, scanner modules and optional AI-assisted review. |
+| [**Bucin**](https://github.com/Masriyan/Bucin) | External reconnaissance and asset discovery experiments for authorized targets. |
+| [**CVE-2026-85097**](https://github.com/Masriyan/CVE-2026-85097) | Research and PoC for a specific vulnerability, including checkers and defensive rule examples. |
+| [**ExpertRecon**](https://github.com/Masriyan/ExpertRecon) | A powerful reconnaissance and exploitation framework integrating various techniques and third-party APIs. |
+| [**ExpertXSS**](https://github.com/Masriyan/ExpertXSS) | A context-aware XSS and reflection testing utility designed for permitted targets. |
+| [**Waduh**](https://github.com/Masriyan/Waduh) | A WordPress assessment toolkit combining enumeration, scanner modules, and optional AI-assisted review. |
 
-### Cloud security and secret exposure
+</details>
 
-| Repository | Scope |
-| --- | --- |
-| [**FuFuFaFa**](https://github.com/Masriyan/FuFuFaFa) | An AWS cloud-auditing framework for reviewing security configuration and possible exposures. |
-| [**No-Secret-Scan-**](https://github.com/Masriyan/No-Secret-Scan-) | A scanner aimed at finding potentially sensitive values exposed in web content. |
-| [**No-Secret-Scan-Github-Gitlab**](https://github.com/Masriyan/No-Secret-Scan-Github-Gitlab) | Scans GitHub and GitLab repositories for possible hardcoded credentials, keys and tokens. |
+### ☁️ Cloud Security & Secret Exposure
 
-### Research, learning and utilities
+<details>
+<summary>Click to expand (3 repositories)</summary>
 
 | Repository | Scope |
 | --- | --- |
-| [**FedChecks**](https://github.com/Masriyan/FedChecks) | Fedora post-installation checks and system-health reporting utilities. |
-| [**Jomok**](https://github.com/Masriyan/Jomok) | A research and educational repository containing experimental material. |
+| [**FuFuFaFa**](https://github.com/Masriyan/FuFuFaFa) | An AWS cloud-auditing framework for reviewing security configurations and identifying potential exposures. |
+| [**No-Secret-Scan-**](https://github.com/Masriyan/No-Secret-Scan-) | A scanner aimed at finding potentially sensitive values and hardcoded credentials exposed in web content. |
+| [**No-Secret-Scan-Github-Gitlab**](https://github.com/Masriyan/No-Secret-Scan-Github-Gitlab) | Scans GitHub and GitLab repositories for possible hardcoded credentials, API keys, and tokens. |
+
+</details>
+
+### 📚 Research, Learning & Utilities
+
+<details>
+<summary>Click to expand (8 repositories)</summary>
+
+| Repository | Scope |
+| --- | --- |
+| [**FedChecks**](https://github.com/Masriyan/FedChecks) | Fedora post-installation checks, system-health reporting utilities, and automated setup scripts. |
+| [**Jomok**](https://github.com/Masriyan/Jomok) | A research and educational repository containing experimental security material. |
 | [**Masriyan**](https://github.com/Masriyan/Masriyan) | The repository that maintains this GitHub profile and its documentation. |
-| [**samnayiransomware**](https://github.com/Masriyan/samnayiransomware) | A ransomware-behavior simulation project intended for controlled research environments. |
-| [**security-life.Hacktools**](https://github.com/Masriyan/security-life.Hacktools) | A collection of smaller security-related tools and utilities. |
-| [**Threat-Model-Exploration**](https://github.com/Masriyan/Threat-Model-Exploration) | Threat-modeling templates, examples, case studies and learning challenges. |
-| [**war-dashboard**](https://github.com/Masriyan/war-dashboard) | An experimental dashboard for tracking public reporting about an ongoing conflict; sources require independent verification. |
+| [**mbg-dashboard**](https://github.com/Masriyan/mbg-dashboard) | Experimental dashboard interfaces for data visualization and reporting. |
+| [**OMUNG-OS**](https://github.com/Masriyan/OMUNG-OS) | A research project exploring the development of a tiny micro operating system. |
+| [**security-life.Hacktools**](https://github.com/Masriyan/security-life.Hacktools) <sub>(archived)</sub> | A legacy collection of smaller security-related tools and utilities. |
+| [**Threat-Model-Exploration**](https://github.com/Masriyan/Threat-Model-Exploration) | Threat-modeling templates, examples, case studies, and learning challenges. |
+| [**war-dashboard**](https://github.com/Masriyan/war-dashboard) | An experimental dashboard for tracking public reporting about ongoing conflicts; sources require independent verification. |
+
+</details>
+
 <!-- REPOSITORIES:END -->
 
-<sub>The accompanying GitHub Actions workflow can refresh this directory from all of my public GitHub repositories. Repository metadata and project scopes can change, so each project's own README is the primary source for its current capabilities.</sub>
+<sub>The accompanying GitHub Actions workflow can refresh this directory from all of my public GitHub repositories. Repository metadata and project scopes can change, so each project's own README remains the primary source for its current capabilities.</sub>
 
 ---
 
-## How I approach open-source security work
-
-**Evidence before assumptions.** I try to distinguish confirmed observations from heuristics, especially in threat intelligence and malware triage.
-
-**Small tools are allowed to stay small.** A single-purpose script is sometimes more helpful than a complicated platform.
-
-**Know the limitations.** A suspicious pattern is not always malicious, and a scan result is not a substitute for investigation.
-
-**Use the tools responsibly.** Anything involving scanning, exploitation, or adversary simulation belongs on systems you own or are explicitly authorized to assess.
-
-**Keep learning in public.** Bug reports, corrections, ideas, and contributions are welcome. A thoughtful issue can be as helpful as a pull request.
-
-## Notes, writing and contact
-
-When I have something worth documenting, I usually put it in a repository or write about it here:
-
-- [security-life.org](https://www.security-life.org) for articles and experiments
-- [Medium](https://sudo3rs.medium.com/) and [Blogger](https://ibliz-muda.blogspot.com/) for longer notes
-- [LinkedIn](https://www.linkedin.com/in/sudo3rs/) and [X](https://x.com/sudo3rs) for occasional updates
-- [Security Life GitHub community](https://github.com/secuity-life-org) for related open-source work
-
-For a project-specific problem, please use that repository's **Issues** or **Discussions**, when enabled. For other conversations, you can contact me at [this email address](mailto:decisive.smelt.akjy@shieldedpost.net).
-
-If something here saved you a little time, I'm glad it did. If you want to [buy me a coffee](https://paypal.me/riyansuryapratama), thank you, but there is absolutely no obligation.
+## 💡 Principles of Open-Source Security Work
 
 <div align="center">
 
+| | |
+|:---:|:---|
+| 🔬 | **Evidence before assumptions.** I strive to distinguish confirmed observations from heuristics, particularly in threat intelligence and malware triage. |
+| 🎯 | **Small tools are allowed to stay small.** A single-purpose script is sometimes more helpful and maintainable than a complicated platform. |
+| ⚠️ | **Know the limitations.** A suspicious pattern is not always malicious, and a scan result is not a substitute for thorough investigation. |
+| 🛡️ | **Use tools responsibly.** Anything involving scanning, exploitation, or adversary simulation belongs exclusively on systems you own or are explicitly authorized to assess. |
+| 🤝 | **Keep learning in public.** Bug reports, corrections, ideas, and contributions are always welcome. A thoughtful issue can be just as helpful as a pull request. |
+
+</div>
+
 ---
 
-<sub>Built with curiosity, revised with feedback, and shared for people who are still figuring things out too.</sub>
+## 📝 Notes, Writing & Contact
+
+When I have findings worth documenting, I usually publish them in a repository or write about them on my platforms:
+
+<div align="center">
+
+<a href="https://www.security-life.org"><img src="https://img.shields.io/badge/Website-security--life.org-blue?style=for-the-badge&logo=firefox&logoColor=white" alt="Website" /></a>
+<a href="https://sudo3rs.medium.com/"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://www.linkedin.com/in/sudo3rs/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/sudo3rs"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
+<a href="https://github.com/security-life-org"><img src="https://img.shields.io/badge/Organization-security--life--org-181717?style=for-the-badge&logo=github&logoColor=white" alt="Organization" /></a>
+
+</div>
+
+<br/>
+
+For project-specific problems, please use that repository's **Issues** or **Discussions** tab. For direct professional inquiries or collaborations, you can reach me at [riyan.pratama@security-life.org](mailto:riyan.pratama@security-life.org).
+
+If any of these tools have saved you time or aided your research, I am genuinely glad to hear it. If you would like to support my work, you can [buy me a coffee](https://paypal.me/riyansuryapratama)—though there is absolutely no obligation.
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+
+<sub>Built with curiosity, revised through feedback, and shared for those who are still figuring things out, too.</sub>
+
+<br/>
+<br/>
+
+![Made with love](https://img.shields.io/badge/Made%20with-❤️-red?style=flat-square)
+![Open Source](https://img.shields.io/badge/Open%20Source-✓-green?style=flat-square)
+![Indonesia](https://img.shields.io/badge/From-Indonesia-red?style=flat-square)
 
 </div>
