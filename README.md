@@ -1,30 +1,53 @@
+<!-- ────────────────────────────────────────────────────────────── -->
+<!--  sudo3rs (Masriyan) · GitHub profile · terminal / silver theme  -->
+<!-- ────────────────────────────────────────────────────────────── -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=sudo3rs%20(Masriyan)&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0A0B0D&height=6&width=100%&section=header" width="100%" alt="" />
 
-# Welcome to my Github Profile 
+</div>
 
-*Threat Hunting · Digital Forensics & Incident Response · Detection Engineering · OSINT · Security Automation*
+```text
+┌─[ sudo3rs@security-life.org ]────────────────────────[ v2026 ]─┐
+│                                                                │
+│                  _      _____                                  │
+│    ___ _   _  __| | ___|___ / _ __ ___                         │
+│   / __| | | |/ _` |/ _ \ |_ \| '__/ __|                        │
+│   \__ \ |_| | (_| | (_) |__) | |  \__ \                        │
+│   |___/\__,_|\__,_|\___/____/|_|  |___/                        │
+│                                                                │
+│   threat hunting · dfir · detection engineering · osint        │
+│   security automation · tooling · research                     │
+│                                                                │
+│   $ whoami_                                                    │
+│                                                                │
+└────────────────────────────────────────────────────────────────┘
+```
+
+<div align="center">
+
+**Threat Hunting · Digital Forensics & Incident Response · Detection Engineering · OSINT · Security Automation**
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Masriyan&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Masriyan?label=Followers&style=flat-square&color=blue" alt="Followers" />
-  <img src="https://img.shields.io/badge/Indonesia-🇮🇩-red?style=flat-square" alt="Indonesia" />
+  <img src="https://komarev.com/ghpvc/?username=Masriyan&label=profile%20views&color=14171c&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Masriyan?label=followers&style=flat-square&color=14171c&labelColor=0d0f12&logoColor=c8ccd0" alt="Followers" />
+  <img src="https://img.shields.io/badge/based%20in-indonesia-14171c?style=flat-square&labelColor=0d0f12" alt="Indonesia" />
 </p>
 
 <p>
-  <a href="https://github.com/Masriyan"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.security-life.org"><img src="https://img.shields.io/badge/Website-security--life.org-blue?style=flat-square&logo=firefox&logoColor=white" alt="Website" /></a>
-  <a href="https://sudo3rs.medium.com/"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://www.linkedin.com/in/sudo3rs/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/sudo3rs"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a>
+  <a href="https://github.com/Masriyan"><img src="https://img.shields.io/badge/github-14171c?style=flat-square&logo=github&logoColor=c8ccd0&labelColor=14171c" alt="GitHub" /></a>
+  <a href="https://www.security-life.org"><img src="https://img.shields.io/badge/security--life.org-14171c?style=flat-square&logo=firefox&logoColor=c8ccd0&labelColor=14171c" alt="Website" /></a>
+  <a href="https://sudo3rs.medium.com/"><img src="https://img.shields.io/badge/medium-14171c?style=flat-square&logo=medium&logoColor=c8ccd0&labelColor=14171c" alt="Medium" /></a>
+  <a href="https://www.linkedin.com/in/sudo3rs/"><img src="https://img.shields.io/badge/linkedin-14171c?style=flat-square&logo=linkedin&logoColor=c8ccd0&labelColor=14171c" alt="LinkedIn" /></a>
+  <a href="https://x.com/sudo3rs"><img src="https://img.shields.io/badge/x%20(twitter)-14171c?style=flat-square&logo=x&logoColor=c8ccd0&labelColor=14171c" alt="Twitter" /></a>
 </p>
 
 </div>
 
 ---
 
-## 👋 About Me
+## `$ whoami`
 
 My professional focus lies at the intersection of **incident response, threat intelligence, detection engineering, and the development of practical security tools**.
 
@@ -36,133 +59,133 @@ I value **practical solutions, readable code, reproducible research, and constru
 
 ---
 
-## 🎯 Core Focus Areas
+## `$ focus --areas`
 
 <table>
   <tr>
     <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/Threat%20Intelligence-🎯-blue?style=for-the-badge" /><br/>
-      <small>Synthesizing scattered indicators and OSINT data into actionable intelligence</small>
+      <img src="https://img.shields.io/badge/Threat%20Intelligence-14171c?style=for-the-badge&labelColor=0d0f12" alt="Threat Intelligence" /><br/>
+      <sub>Synthesizing scattered indicators and OSINT data into actionable intelligence</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/DFIR-🔍-green?style=for-the-badge" /><br/>
-      <small>Systematic artifact collection and evidence-based reporting</small>
+      <img src="https://img.shields.io/badge/DFIR-14171c?style=for-the-badge&labelColor=0d0f12" alt="DFIR" /><br/>
+      <sub>Systematic artifact collection and evidence-based reporting</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/Detection%20Engineering-⚙️-orange?style=for-the-badge" /><br/>
-      <small>Developing SIEM use cases and automated response workflows</small>
+      <img src="https://img.shields.io/badge/Detection%20Engineering-14171c?style=for-the-badge&labelColor=0d0f12" alt="Detection Engineering" /><br/>
+      <sub>Developing SIEM use cases and automated response workflows</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/Security%20Tooling-🛠️-purple?style=for-the-badge" /><br/>
-      <small>Creating focused utilities that streamline repetitive tasks</small>
+      <img src="https://img.shields.io/badge/Security%20Tooling-14171c?style=for-the-badge&labelColor=0d0f12" alt="Security Tooling" /><br/>
+      <sub>Creating focused utilities that streamline repetitive tasks</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/AI%20Security-🤖-red?style=for-the-badge" /><br/>
-      <small>Exploring practical AI applications with strict oversight</small>
+      <img src="https://img.shields.io/badge/AI%20Security-14171c?style=for-the-badge&labelColor=0d0f12" alt="AI Security" /><br/>
+      <sub>Exploring practical AI applications with strict oversight</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## `$ stack`
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Shell" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Python-14171c?style=flat-square&logo=python&logoColor=c8ccd0&labelColor=14171c" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-14171c?style=flat-square&logo=go&logoColor=c8ccd0&labelColor=14171c" alt="Go" />
+  <img src="https://img.shields.io/badge/PowerShell-14171c?style=flat-square&logo=powershell&logoColor=c8ccd0&labelColor=14171c" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Shell-14171c?style=flat-square&logo=gnu-bash&logoColor=c8ccd0&labelColor=14171c" alt="Shell" />
+  <img src="https://img.shields.io/badge/JavaScript-14171c?style=flat-square&logo=javascript&logoColor=c8ccd0&labelColor=14171c" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-14171c?style=flat-square&logo=typescript&logoColor=c8ccd0&labelColor=14171c" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C-14171c?style=flat-square&logo=c&logoColor=c8ccd0&labelColor=14171c" alt="C" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SIEM-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="SIEM" />
-  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-E51919?style=flat-square" alt="MITRE ATT&CK" />
-  <img src="https://img.shields.io/badge/OSINT-FF6F00?style=flat-square&logo=google&logoColor=white" alt="OSINT" />
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/SIEM-14171c?style=flat-square&logo=microsoft&logoColor=c8ccd0&labelColor=14171c" alt="SIEM" />
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-14171c?style=flat-square&labelColor=14171c" alt="MITRE ATT&CK" />
+  <img src="https://img.shields.io/badge/OSINT-14171c?style=flat-square&logo=google&logoColor=c8ccd0&labelColor=14171c" alt="OSINT" />
+  <img src="https://img.shields.io/badge/AWS-14171c?style=flat-square&logo=amazon-aws&logoColor=c8ccd0&labelColor=14171c" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-14171c?style=flat-square&logo=docker&logoColor=c8ccd0&labelColor=14171c" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-14171c?style=flat-square&logo=linux&logoColor=c8ccd0&labelColor=14171c" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows-14171c?style=flat-square&logo=windows&logoColor=c8ccd0&labelColor=14171c" alt="Windows" />
 </p>
 
 ---
 
-## 📊 GitHub Statistics
+## `$ stats`
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=Masriyan&theme=radical&hide_border=true&ring=ff6e96&fire=79dafa&currStreakLabel=79dafa" alt="GitHub Streak" width="60%"/>
+  <img src="https://streak-stats.demolab.com?user=Masriyan&hide_border=true&background=0A0B0D&border=23272E&stroke=23272E&ring=C8CCD0&fire=E8EBEE&currStreakNum=F0F2F4&currStreakLabel=D6DADE&sideNums=D6DADE&sideLabels=9AA1A9&dates=6A7079&dayLabels=9AA1A9" alt="GitHub Streak" width="60%"/>
 
 </div>
 
 <div align="center">
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Masriyan&theme=radical" alt="Profile Details" width="90%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Masriyan&theme=github_dark" alt="Profile Details" width="90%"/>
 
 </div>
 
 <div align="center">
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masriyan&theme=radical" alt="Top Languages by Repo" height="180em"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masriyan&theme=radical" alt="Top Languages by Commit" height="180em"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masriyan&theme=github_dark" alt="Top Languages by Repo" height="180em"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masriyan&theme=github_dark" alt="Top Languages by Commit" height="180em"/>
 
 </div>
 
 <div align="center">
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Masriyan&theme=radical" alt="Stats" height="180em"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Masriyan&theme=radical&utcOffset=7" alt="Productive Time (UTC+7)" height="180em"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Masriyan&theme=github_dark" alt="Stats" height="180em"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Masriyan&theme=github_dark&utcOffset=7" alt="Productive Time (UTC+7)" height="180em"/>
 
 </div>
 
 <div align="center">
 
-  <img src="https://ghchart.rshah.org/ff6e96/Masriyan" alt="Contribution Graph" width="100%"/>
+  <img src="https://ghchart.rshah.org/9aa1a9/Masriyan" alt="Contribution Graph" width="100%"/>
 
 </div>
 
 ---
 
-## 🌟 Featured Projects
+## `$ ls featured/`
 
 These repositories are good starting points if you are exploring my work.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔍 <a href="https://github.com/Masriyan/FlatScan">FlatScan</a></h3>
-      <p><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/FlatScan?style=flat-square" /></p>
+      <h3><a href="https://github.com/Masriyan/FlatScan">FlatScan</a></h3>
+      <p><img src="https://img.shields.io/badge/Go-14171c?style=flat-square&logo=go&logoColor=c8ccd0&labelColor=14171c" /> <img src="https://img.shields.io/github/stars/Masriyan/FlatScan?style=flat-square&color=14171c&labelColor=0d0f12&logoColor=c8ccd0" /></p>
       <p>A static malware triage and analysis engine. Inspects files without execution, extracts IOCs, analyzes PE metadata, and exports structured findings.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill">Claude-Code-CyberSecurity-Skill</a></h3>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/Claude-Code-CyberSecurity-Skill?style=flat-square" /></p>
+      <h3><a href="https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill">Claude-Code-CyberSecurity-Skill</a></h3>
+      <p><img src="https://img.shields.io/badge/Python-14171c?style=flat-square&logo=python&logoColor=c8ccd0&labelColor=14171c" /> <img src="https://img.shields.io/github/stars/Masriyan/Claude-Code-CyberSecurity-Skill?style=flat-square&color=14171c&labelColor=0d0f12&logoColor=c8ccd0" /></p>
       <p>A comprehensive suite of structured Claude Code skills tailored for defensive, authorized offensive, CTI, malware analysis, and AI security workflows.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📦 <a href="https://github.com/Masriyan/OpenBOM">OpenBOM</a></h3>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/OpenBOM?style=flat-square" /></p>
+      <h3><a href="https://github.com/Masriyan/OpenBOM">OpenBOM</a></h3>
+      <p><img src="https://img.shields.io/badge/Python-14171c?style=flat-square&logo=python&logoColor=c8ccd0&labelColor=14171c" /> <img src="https://img.shields.io/github/stars/Masriyan/OpenBOM?style=flat-square&color=14171c&labelColor=0d0f12&logoColor=c8ccd0" /></p>
       <p>An open-source supply-chain threat-hunting platform that builds detailed Software Bill of Materials (SBOM) for Linux fleets to identify dependency risks.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🍎 <a href="https://github.com/Masriyan/MacFIRE">MacFIRE</a></h3>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/MacFIRE?style=flat-square" /></p>
+      <h3><a href="https://github.com/Masriyan/MacFIRE">MacFIRE</a></h3>
+      <p><img src="https://img.shields.io/badge/Python-14171c?style=flat-square&logo=python&logoColor=c8ccd0&labelColor=14171c" /> <img src="https://img.shields.io/github/stars/Masriyan/MacFIRE?style=flat-square&color=14171c&labelColor=0d0f12&logoColor=c8ccd0" /></p>
       <p>A macOS-oriented forensic collection and incident-response utility for live triage, artifact review, and structured reporting.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎯 <a href="https://github.com/Masriyan/ExpertRecon">ExpertRecon</a></h3>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/ExpertRecon?style=flat-square" /></p>
+      <h3><a href="https://github.com/Masriyan/ExpertRecon">ExpertRecon</a></h3>
+      <p><img src="https://img.shields.io/badge/Python-14171c?style=flat-square&logo=python&logoColor=c8ccd0&labelColor=14171c" /> <img src="https://img.shields.io/github/stars/Masriyan/ExpertRecon?style=flat-square&color=14171c&labelColor=0d0f12&logoColor=c8ccd0" /></p>
       <p>An integrated reconnaissance tool combining various OSINT and active scanning techniques to help security professionals map authorized attack surfaces.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/Masriyan/Asu-SOAR">Asu-SOAR</a></h3>
-      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/github/stars/Masriyan/Asu-SOAR?style=flat-square" /></p>
+      <h3><a href="https://github.com/Masriyan/Asu-SOAR">Asu-SOAR</a></h3>
+      <p><img src="https://img.shields.io/badge/TypeScript-14171c?style=flat-square&logo=typescript&logoColor=c8ccd0&labelColor=14171c" /> <img src="https://img.shields.io/github/stars/Masriyan/Asu-SOAR?style=flat-square&color=14171c&labelColor=0d0f12&logoColor=c8ccd0" /></p>
       <p>An experimental Security Orchestration, Automation, and Response (SOAR) platform designed to unify various security tools into a cohesive operational interface.</p>
     </td>
   </tr>
@@ -172,13 +195,13 @@ These repositories are good starting points if you are exploring my work.
 
 ---
 
-## 📂 Repository Directory
+## `$ tree repos/`
 
 I group my public work by its primary purpose rather than by popularity. Some repositories overlap across disciplines, so each appears once in the catalog below. Archived projects remain listed as they may still serve as useful references.
 
 <!-- REPOSITORIES:START -->
 
-### 🤖 AI, Agent Workflows & Automation
+### AI, Agent Workflows & Automation
 
 <details>
 <summary>Click to expand (8 repositories)</summary>
@@ -196,7 +219,7 @@ I group my public work by its primary purpose rather than by popularity. Some re
 
 </details>
 
-### 🔬 Malware Analysis, DFIR & Detection
+### Malware Analysis, DFIR & Detection
 
 <details>
 <summary>Click to expand (11 repositories)</summary>
@@ -217,7 +240,7 @@ I group my public work by its primary purpose rather than by popularity. Some re
 
 </details>
 
-### 🌐 Threat Intelligence & OSINT
+### Threat Intelligence & OSINT
 
 <details>
 <summary>Click to expand (6 repositories)</summary>
@@ -233,7 +256,7 @@ I group my public work by its primary purpose rather than by popularity. Some re
 
 </details>
 
-### 🎯 Reconnaissance & Authorized Testing
+### Reconnaissance & Authorized Testing
 
 <details>
 <summary>Click to expand (6 repositories)</summary>
@@ -249,7 +272,7 @@ I group my public work by its primary purpose rather than by popularity. Some re
 
 </details>
 
-### ☁️ Cloud Security & Secret Exposure
+### Cloud Security & Secret Exposure
 
 <details>
 <summary>Click to expand (3 repositories)</summary>
@@ -262,7 +285,7 @@ I group my public work by its primary purpose rather than by popularity. Some re
 
 </details>
 
-### 📚 Research, Learning & Utilities
+### Research, Learning & Utilities
 
 <details>
 <summary>Click to expand (8 repositories)</summary>
@@ -286,33 +309,33 @@ I group my public work by its primary purpose rather than by popularity. Some re
 
 ---
 
-## 💡 Principles of Open-Source Security Work
+## `$ cat principles.md`
 
 <div align="center">
 
 | | |
 |:---:|:---|
-| 🔬 | **Evidence before assumptions.** I strive to distinguish confirmed observations from heuristics, particularly in threat intelligence and malware triage. |
-| 🎯 | **Small tools are allowed to stay small.** A single-purpose script is sometimes more helpful and maintainable than a complicated platform. |
-| ⚠️ | **Know the limitations.** A suspicious pattern is not always malicious, and a scan result is not a substitute for thorough investigation. |
-| 🛡️ | **Use tools responsibly.** Anything involving scanning, exploitation, or adversary simulation belongs exclusively on systems you own or are explicitly authorized to assess. |
-| 🤝 | **Keep learning in public.** Bug reports, corrections, ideas, and contributions are always welcome. A thoughtful issue can be just as helpful as a pull request. |
+| `[#]` | **Evidence before assumptions.** I strive to distinguish confirmed observations from heuristics, particularly in threat intelligence and malware triage. |
+| `[>]` | **Small tools are allowed to stay small.** A single-purpose script is sometimes more helpful and maintainable than a complicated platform. |
+| `[!]` | **Know the limitations.** A suspicious pattern is not always malicious, and a scan result is not a substitute for thorough investigation. |
+| `[*]` | **Use tools responsibly.** Anything involving scanning, exploitation, or adversary simulation belongs exclusively on systems you own or are explicitly authorized to assess. |
+| `[~]` | **Keep learning in public.** Bug reports, corrections, ideas, and contributions are always welcome. A thoughtful issue can be just as helpful as a pull request. |
 
 </div>
 
 ---
 
-## 📝 Notes, Writing & Contact
+## `$ contact`
 
 When I have findings worth documenting, I usually publish them in a repository or write about them on my platforms:
 
 <div align="center">
 
-<a href="https://www.security-life.org"><img src="https://img.shields.io/badge/Website-security--life.org-blue?style=for-the-badge&logo=firefox&logoColor=white" alt="Website" /></a>
-<a href="https://sudo3rs.medium.com/"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-<a href="https://www.linkedin.com/in/sudo3rs/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/sudo3rs"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
-<a href="https://github.com/security-life-org"><img src="https://img.shields.io/badge/Organization-security--life--org-181717?style=for-the-badge&logo=github&logoColor=white" alt="Organization" /></a>
+<a href="https://www.security-life.org"><img src="https://img.shields.io/badge/security--life.org-14171c?style=for-the-badge&logo=firefox&logoColor=c8ccd0&labelColor=0d0f12" alt="Website" /></a>
+<a href="https://sudo3rs.medium.com/"><img src="https://img.shields.io/badge/medium-14171c?style=for-the-badge&logo=medium&logoColor=c8ccd0&labelColor=0d0f12" alt="Medium" /></a>
+<a href="https://www.linkedin.com/in/sudo3rs/"><img src="https://img.shields.io/badge/linkedin-14171c?style=for-the-badge&logo=linkedin&logoColor=c8ccd0&labelColor=0d0f12" alt="LinkedIn" /></a>
+<a href="https://x.com/sudo3rs"><img src="https://img.shields.io/badge/x%20(twitter)-14171c?style=for-the-badge&logo=x&logoColor=c8ccd0&labelColor=0d0f12" alt="Twitter" /></a>
+<a href="https://github.com/security-life-org"><img src="https://img.shields.io/badge/org%20·%20security--life--org-14171c?style=for-the-badge&logo=github&logoColor=c8ccd0&labelColor=0d0f12" alt="Organization" /></a>
 
 </div>
 
@@ -326,15 +349,15 @@ If any of these tools have saved you time or aided your research, I am genuinely
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0A0B0D&height=6&width=100%&section=footer" width="100%" alt="" />
 
 <sub>Built with curiosity, revised through feedback, and shared for those who are still figuring things out, too.</sub>
 
 <br/>
 <br/>
 
-![Made with love](https://img.shields.io/badge/Made%20with-❤️-red?style=flat-square)
-![Open Source](https://img.shields.io/badge/Open%20Source-✓-green?style=flat-square)
-![Indonesia](https://img.shields.io/badge/From-Indonesia-red?style=flat-square)
+<img src="https://img.shields.io/badge/made%20with-%E2%9D%A4-14171c?style=flat-square&labelColor=0d0f12" alt="Made with love" />
+<img src="https://img.shields.io/badge/open%20source-%E2%9C%93-14171c?style=flat-square&labelColor=0d0f12" alt="Open Source" />
+<img src="https://img.shields.io/badge/from-indonesia-14171c?style=flat-square&labelColor=0d0f12" alt="Indonesia" />
 
 </div>
